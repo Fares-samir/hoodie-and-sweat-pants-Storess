@@ -1,0 +1,138 @@
+.navbar {
+  background-color: #3e2723; /* بني غامق */
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+/* الشعار */
+.logo {
+  font-size: 28px;
+  color: #ffe082;
+  font-weight: bold;
+  text-decoration: none; /* يشيل الخط */
+}
+
+/* الروابط */
+.navLinks {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin: 0;
+}
+
+.navLinks li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.navLinks li a:hover {
+  color: #ffe082;
+}
+
+.active {
+  color: #ffe082 !important;
+}
+
+/* الأيقونات */
+.socialIcons {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-left: 20px;
+}
+
+.socialIcons a {
+  color: white;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.socialIcons a:hover {
+  color: #ffe082;
+}
+
+/* زر القائمة */
+.menuBtn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 25px;
+  display: none;
+}
+
+/* ------- للشاشات الكبيرة ------- */
+@media (min-width: 993px) {
+  .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  /* Luxury ناحية الشمال */
+  .logo {
+    margin-right: auto;
+  }
+
+  /* اللينكات + الأيقونات ناحية اليمين */
+  .navLinks {
+    margin-left: auto;
+  }
+
+  .socialIcons {
+    margin-left: 25px;
+  }
+}
+
+/* ------- للشاشات الصغيرة ------- */
+@media (max-width: 992px) {
+  .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  /* اللوجو شمال */
+  .logo {
+    order: 1;
+  }
+
+  /* الزرار يمين */
+  .menuBtn {
+    display: block;
+    order: 2;
+  }
+
+  /* اللينكات المخفية */
+  .navLinks {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    background-color: #4e342e;
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 15px 20px;
+    gap: 15px;
+    transform: translateY(-200%);
+    transition: 0.4s ease;
+  }
+
+  .showMenu {
+    transform: translateY(0);
+  }
+
+  /* الأيقونات تظهر جوه المينيو */
+  .socialIcons {
+    display: none;
+  }
+
+  .showMenu .socialIcons {
+    display: flex;
+    margin-top: 15px;
+  }
+}

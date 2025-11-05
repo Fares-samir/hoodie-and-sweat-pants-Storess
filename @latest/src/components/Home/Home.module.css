@@ -1,0 +1,182 @@
+/* ===== Reset + Box Sizing ===== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  overflow-x: hidden;
+  background: linear-gradient(135deg, #3e2723, #5d4037);
+  font-family: "Poppins", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ===== Video Section ===== */
+.welcome {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  overflow: hidden;
+  padding: 0;
+  margin: 0;
+}
+
+.backgroundVideo {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: translate(-50%, -50%);
+  z-index: 0;
+  background: #000;
+}
+
+/* زر Shop Now */
+.shopNowWrapper {
+  z-index: 2;
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.shopNowBtn {
+  padding: 15px 35px;
+  background-color: #ff6600;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 30px;
+  cursor: pointer;
+  text-decoration: none;
+  font-size: 1.1rem;
+  border: none;
+}
+
+/* Marquee تحت الزر */
+.marquee {
+  width: 100%;
+  text-align: center;
+  padding: 0 8px 15px 8px;
+  z-index: 2;
+  overflow: hidden;
+}
+
+.marquee p {
+  display: inline-block;
+  white-space: nowrap;
+  color: #ffb366;
+  font-weight: 600;
+  font-size: 1rem;
+  margin: 0;
+  animation: scroll 20s linear infinite; /* أسرع */
+}
+
+@keyframes scroll {
+  0% { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+
+/* ===== Hoodies Section ===== */
+.hoodiesSection {
+  width: 100%;
+  margin: 0;
+  padding: 30px 8px 40px 8px;
+  background: linear-gradient(135deg, #3e2723, #5d4037);
+  color: #f5f5dc;
+}
+
+.sectionTitle {
+  margin: 0;
+  padding: 0 8px;
+  text-align: center;
+  font-size: 2rem;
+  color: #ffe082;
+  font-weight: 600;
+}
+
+/* شبكة الهوديز */
+.hoodiesContainer {
+  width: 100%;
+  margin: 18px 0 0 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 14px;
+  align-items: start;
+  justify-items: center;
+  padding: 0 8px;
+}
+
+.hoodyCard {
+  width: 100%;
+  max-width: 260px;
+  background: rgba(255,255,255,0.02);
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+  padding-bottom: 12px;
+  margin: 0;
+}
+
+.hoodyImage {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-bottom: 1px solid rgba(255,255,255,0.03);
+}
+
+.productName {
+  margin: 10px 0 4px 0;
+  font-weight: 600;
+  color: #fff;
+}
+
+.productPrice {
+  margin: 0 0 8px 0;
+  color: #ffd59a;
+  font-weight: 600;
+}
+
+.buyBtn {
+  padding: 8px 14px;
+  background: #ff6600;
+  color: #fff;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.hoodyCard:hover {
+  transform: translateY(-6px);
+  transition: transform 220ms ease;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.45);
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 1024px) {
+  .hoodyImage { height: 200px; }
+  .hoodyCard { max-width: 230px; }
+}
+
+@media (max-width: 600px) {
+  .hoodyImage { height: 180px; }
+  .hoodyCard { max-width: 100%; }
+  .shopNowBtn { font-size: 1rem; padding: 12px 22px; }
+  .marquee p { 
+    display: inline-block; 
+    font-size: 0.9rem; 
+  }
+}

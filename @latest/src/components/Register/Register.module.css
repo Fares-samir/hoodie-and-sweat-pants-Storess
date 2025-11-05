@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+.childContainer {
+  font-family: "Poppins", sans-serif;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #3e2723, #5d4037);
+  color: #f5f5dc;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.productWrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  max-width: 1200px;
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+}
+
+/* الصورة الكبيرة */
+.mainImageWrapper {
+  flex: 1 1 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.mainImage {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  object-fit: cover;
+  margin-bottom: 15px;
+  border: 2px solid #ffe082;
+}
+
+/* الصور الصغيرة */
+.thumbsWrapper {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.thumbImage {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s, border 0.3s;
+  border: 2px solid transparent;
+}
+
+.thumbImage:hover {
+  transform: scale(1.1);
+  border: 2px solid #ffe082;
+}
+
+/* الفورم */
+.formWrapper {
+  flex: 1 1 350px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background-color: rgba(255, 255, 255, 0.03);
+  border-radius: 10px;
+  padding: 25px;
+}
+
+.formWrapper h2 {
+  color: #ffe082;
+  margin: 0;
+}
+
+.formWrapper p {
+  margin: 5px 0 15px 0;
+  font-weight: bold;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form label {
+  display: flex;
+  flex-direction: column;
+  font-weight: 500;
+}
+
+.form input {
+  padding: 10px;
+  margin-top: 6px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  color: #3e2723;
+}
+
+.form button {
+  padding: 10px;
+  background-color: #ffe082;
+  color: #3e2723;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+
+.form button:hover {
+  background-color: #ffecb3;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .productWrapper {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .mainImageWrapper,
+  .formWrapper {
+    width: 100%;
+  }
+}
